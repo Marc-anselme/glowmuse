@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glowmuse — Unleash Your Inner Radiance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,600&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav>
+  <div class="logo" data-page="home">Glowmuse</div>
+  <ul class="nav-links">
+    <li><a id="nav-home" class="active" data-page="home">Home</a></li>
+    <li><a id="nav-eyes"  data-page="eyes">Eyes</a></li>
+    <li><a id="nav-lips"  data-page="lips">Lips</a></li>
+    <li><a id="nav-face"  data-page="face">Face</a></li>
+    <li><a id="nav-skin"  data-page="skin">Skin</a></li>
+    <li><a id="nav-offers"   data-page="offers">Offers</a></li>
+    <li><a id="nav-gifting"  data-page="gifting">Gifting</a></li>
+    <li><a id="nav-tutorial" data-page="tutorial">Tutorial</a></li>
+    <li><a id="nav-blog"     data-page="blog">Blog</a></li>
+    <li><a id="nav-contact"  data-page="contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <svg class="nav-icon" id="btn-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35" stroke-linecap="round"/></svg>
+    <div class="cart-wrap" id="btn-cart">
+      <svg class="nav-icon" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══ MOBILE MENU ══ -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a data-page="home"     data-close-menu>Home</a></li>
+    <li><a data-page="eyes"     data-close-menu>Eyes</a></li>
+    <li><a data-page="lips"     data-close-menu>Lips</a></li>
+    <li><a data-page="face"     data-close-menu>Face</a></li>
+    <li><a data-page="skin"     data-close-menu>Skin</a></li>
+    <li><a data-page="offers"   data-close-menu>Offers</a></li>
+    <li><a data-page="gifting"  data-close-menu>Gifting</a></li>
+    <li><a data-page="tutorial" data-close-menu>Tutorial</a></li>
+    <li><a data-page="blog"     data-close-menu>Blog</a></li>
+    <li><a data-page="contact"  data-close-menu>Contact</a></li>
+  </ul>
+  <div class="mobile-menu-footer">
+    <button class="btn-primary" data-page="offers" data-close-menu>Shop Now</button>
+  </div>
+</div>
+
+<!-- ══════════════ HOME ══════════════ -->
+<div id="page-home" class="page active">
+  <div class="hero-fullscreen">
+    <img id="hero-bg-img" class="hero-bg-img" alt="" aria-hidden="true">
+    <div class="hero-overlay"></div>
+    <div class="hero-center">
+      <span class="hero-eyebrow a1">Collection 2026</span>
+      <h1 class="hero-title-big a2">Unleash Your<br><em>Inner Radiance</em></h1>
+      <span class="hero-sub-center a3">Look effortlessly radiant with products that save time<br>and feel like you — every single morning.</span>
+      <div class="hero-btns-center a4">
+        <button class="btn-primary" data-page="face">Shop Now</button>
+        <button class="btn-outline-light" data-page="tutorial">&#9654;&nbsp; Watch Tutorial</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label">Bestsellers</p>
+    <h2 class="section-title" style="margin-bottom:8px">Our Most-Loved <em>Products</em></h2>
+    <p class="section-sub">Discover the formulas our community can't stop talking about.</p>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Foundation"></div><div class="product-info"><p class="product-tag">Foundation</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Radiant Skin Tint SPF 30</h3><p class="product-price">$38.00</p><button class="btn-add-cart" data-cart="1">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/1616403/pexels-photo-1616403.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lipstick"></div><div class="product-info"><p class="product-tag">Lips</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Velvet Matte Lip Color</h3><p class="product-price">$24.00</p><button class="btn-add-cart" data-cart="2">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/3373736/pexels-photo-3373736.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mascara"></div><div class="product-info"><p class="product-tag">Eyes</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p><h3 class="product-name">Volume &amp; Lift Mascara</h3><p class="product-price">$22.00</p><button class="btn-add-cart" data-cart="3">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Serum"></div><div class="product-info"><p class="product-tag">Skincare</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Glow Serum Vitamin C</h3><p class="product-price">$52.00</p><button class="btn-add-cart" data-cart="4">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+
+  <div class="banner">
+    <div class="banner-img"><img src="https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Beauty campaign"></div>
+    <div class="banner-content">
+      <p class="section-label">Spring Edit 2026</p>
+      <h2 class="section-title" style="color:var(--cream)">Beauty That Feels<br><em>Like Home</em></h2>
+      <p class="section-sub">Soft textures, buildable coverage, and a finish that feels second-skin.</p>
+      <button class="btn-primary" data-page="offers">Explore the Collection</button>
+    </div>
+  </div>
+
+  <div class="section section-alt">
+    <p class="section-label">Quick Tutorials</p>
+    <h2 class="section-title">Learn in <em>Minutes</em></h2>
+    <p class="section-sub">Real looks, real women, real results — step-by-step guides for every skill level.</p>
+    <div class="tips-grid">
+      <div class="tip-card" data-page="tutorial"><div class="tip-thumb"><img src="https://images.pexels.com/photos/2897531/pexels-photo-2897531.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tutorial 1"><div class="tip-play">&#9654;</div></div><div class="tip-body"><p class="tip-cat">Eyes · 5 Min</p><h3 class="tip-title">Effortless Smokey Eye for Beginners</h3><p class="tip-desc">Three products, five minutes, one stunning result.</p></div></div>
+      <div class="tip-card" data-page="tutorial"><div class="tip-thumb"><img src="https://images.pexels.com/photos/4474052/pexels-photo-4474052.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tutorial 2"><div class="tip-play">&#9654;</div></div><div class="tip-body"><p class="tip-cat">Skin · 3 Min</p><h3 class="tip-title">Flawless Base in Under 3 Minutes</h3><p class="tip-desc">Our speed-routine for busy mornings — coverage that lasts all day.</p></div></div>
+      <div class="tip-card" data-page="tutorial"><div class="tip-thumb"><img src="https://images.pexels.com/photos/3373737/pexels-photo-3373737.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tutorial 3"><div class="tip-play">&#9654;</div></div><div class="tip-body"><p class="tip-cat">Lips · 2 Min</p><h3 class="tip-title">Overline &amp; Perfect Bold Lips</h3><p class="tip-desc">Master the art of the perfect pout with our velvet lip liners.</p></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <p class="section-label text-center">What They Say</p>
+    <h2 class="section-title text-center">Loved by <em>Thousands</em></h2>
+    <div class="divider center"></div>
+    <div class="testimonials">
+      <div class="testi-card"><div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testi-text">"The first foundation that doesn't crease or oxidize on my combination skin. Totally obsessed."</p><p class="testi-author">— Amara K., Lagos</p></div>
+      <div class="testi-card"><div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testi-text">"The mascara is a game changer. It actually holds curl all day. My lashes have never looked this good."</p><p class="testi-author">— Sophie L., Paris</p></div>
+      <div class="testi-card"><div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testi-text">"I received the Glow Kit as a gift and I'm already on my third repurchase. The vitamin C serum is worth every penny."</p><p class="testi-author">— Lena M., Berlin</p></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span style="font-family:'Playfair Display',serif;color:var(--cream);font-size:22px;font-weight:900;display:block;margin-bottom:16px;">Glowmuse</span>
+        <p>Clean, effective beauty made for real life. Formulated with care, tested with integrity.</p>
+        <div class="social-row" style="margin-top:0"><a href="#" style="color:rgba(242,232,219,0.5)">IG</a><a href="#" style="color:rgba(242,232,219,0.5)">FB</a><a href="#" style="color:rgba(242,232,219,0.5)">TW</a><a href="#" style="color:rgba(242,232,219,0.5)">YT</a></div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a data-page="eyes">Eyes</a></li><li><a data-page="lips">Lips</a></li><li><a data-page="face">Face</a></li><li><a data-page="skin">Skin</a></li><li><a data-page="offers">Offers</a></li></ul></div>
+      <div class="footer-col"><h4>Learn</h4><ul><li><a data-page="tutorial">Tutorials</a></li><li><a data-page="blog">Blog</a></li><li><a href="#">Ingredient Glossary</a></li><li><a href="#">Skin Quiz</a></li></ul></div>
+      <div class="footer-col"><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a data-page="contact">Contact</a></li><li><a href="#">Sustainability</a></li><li><a data-page="gifting">Gifting</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Glowmuse. Photos courtesy of Pexels.</p>
+      <div class="footer-social"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </footer>
+</div>
+
+<!-- ══ EYES ══ -->
+<div id="page-eyes" class="page">
+  <div class="eyes-hero">
+    <img src="https://images.pexels.com/photos/2659932/pexels-photo-2659932.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Eyes">
+    <div class="eyes-hero-content">
+      <p class="section-label">Eyes Collection</p>
+      <h1 class="section-title" style="color:white;font-size:clamp(40px,5vw,64px)">Eyes That<br><em>Speak First</em></h1>
+      <p style="color:rgba(255,255,255,0.7);font-size:14px;line-height:1.7;max-width:400px;margin-top:16px;">Mascaras, liners, shadows and palettes designed to frame, define and captivate.</p>
+    </div>
+  </div>
+  <div class="section">
+    <p class="section-label">Shop Eyes</p>
+    <h2 class="section-title">Eye-Catching <em>Essentials</em></h2>
+    <p class="section-sub">Long-wear formulas that survive the longest days — and the best nights.</p>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/3373736/pexels-photo-3373736.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mascara"></div><div class="product-info"><p class="product-tag">Mascara</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Volume &amp; Lift Mascara</h3><p class="product-price">$22.00</p><button class="btn-add-cart" data-cart="3">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/2659932/pexels-photo-2659932.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Palette"></div><div class="product-info"><p class="product-tag">Eyeshadow</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Nude Obsession Palette</h3><p class="product-price">$48.00</p><button class="btn-add-cart" data-cart="5">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Liner"></div><div class="product-info"><p class="product-tag">Liner</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p><h3 class="product-name">Precision Liquid Liner</h3><p class="product-price">$18.00</p><button class="btn-add-cart" data-cart="6">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/2897531/pexels-photo-2897531.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Brow"></div><div class="product-info"><p class="product-tag">Brows</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Feather Brow Pencil</h3><p class="product-price">$20.00</p><button class="btn-add-cart" data-cart="7">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+  <div class="banner">
+    <div class="banner-img"><img src="https://images.pexels.com/photos/3373714/pexels-photo-3373714.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Eye look"></div>
+    <div class="banner-content">
+      <p class="section-label">Tutorial</p>
+      <h2 class="section-title" style="color:var(--cream)">Smokey Eye in<br><em>5 Minutes</em></h2>
+      <p class="section-sub">Our most-watched tutorial — three products, one transformative look.</p>
+      <button class="btn-primary" data-page="tutorial">Watch Now</button>
+    </div>
+  </div>
+  <div class="section section-alt">
+    <div class="testimonials">
+      <div class="testi-card"><div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testi-text">"The mascara holds my curl all day. I've never had that with any other formula."</p><p class="testi-author">— Fatou D.</p></div>
+      <div class="testi-card"><div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testi-text">"This palette has every shade I need for a week's worth of looks. Incredible pigmentation."</p><p class="testi-author">— Aiko N.</p></div>
+      <div class="testi-card"><div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testi-text">"The precision liner draws the sharpest wing I've ever done. Game changer."</p><p class="testi-author">— Clara B.</p></div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ LIPS ══ -->
+<div id="page-lips" class="page">
+  <div class="lips-featured">
+    <div class="lips-block"><img src="https://images.pexels.com/photos/1616403/pexels-photo-1616403.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lips red"><div class="lips-label"><span>Bold</span><h3>Classic Red</h3></div></div>
+    <div class="lips-block"><img src="https://images.pexels.com/photos/3373737/pexels-photo-3373737.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lips nude"><div class="lips-label"><span>Everyday</span><h3>Velvet Nude</h3></div></div>
+    <div class="lips-block"><img src="https://images.pexels.com/photos/2113855/pexels-photo-2113855.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lips berry"><div class="lips-label"><span>Evening</span><h3>Deep Berry</h3></div></div>
+  </div>
+  <div class="section">
+    <p class="section-label">Lips Collection</p>
+    <h2 class="section-title">A Shade for <em>Every Mood</em></h2>
+    <p class="section-sub">Long-wear, non-drying formulas in 48 shades — from barely-there nudes to show-stopping reds.</p>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/1616403/pexels-photo-1616403.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lipstick"></div><div class="product-info"><p class="product-tag">Lipstick</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Velvet Matte Lip Color</h3><p class="product-price">$24.00</p><button class="btn-add-cart" data-cart="2">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/2113855/pexels-photo-2113855.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gloss"></div><div class="product-info"><p class="product-tag">Gloss</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p><h3 class="product-name">Mirror Shine Lip Gloss</h3><p class="product-price">$19.00</p><button class="btn-add-cart" data-cart="8">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/3373737/pexels-photo-3373737.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Liner"></div><div class="product-info"><p class="product-tag">Lip Liner</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Define &amp; Fill Lip Liner</h3><p class="product-price">$16.00</p><button class="btn-add-cart" data-cart="9">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Balm"></div><div class="product-info"><p class="product-tag">Lip Balm</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Overnight Plumping Balm</h3><p class="product-price">$14.00</p><button class="btn-add-cart" data-cart="10">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ FACE ══ -->
+<div id="page-face" class="page">
+  <div class="page-hero-strip face-light">
+    <div class="face-split">
+      <div>
+        <p class="section-label">Face Collection</p>
+        <h1 class="section-title" style="font-size:clamp(38px,5vw,64px)">Your Best Face,<br><em>Every Day</em></h1>
+        <p class="section-sub">Foundations, blushes, contours and highlighters that work with your skin — not against it.</p>
+        <button class="btn-primary" data-page="skin">Shop All Face</button>
+      </div>
+      <div class="face-hero-img"><img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Face makeup"></div>
+    </div>
+  </div>
+  <div class="section">
+    <p class="section-label">Face Essentials</p>
+    <h2 class="section-title">Build Your <em>Perfect Base</em></h2>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Foundation"></div><div class="product-info"><p class="product-tag">Foundation</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Radiant Skin Tint SPF 30</h3><p class="product-price">$38.00</p><button class="btn-add-cart" data-cart="1">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/6624862/pexels-photo-6624862.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blush"></div><div class="product-info"><p class="product-tag">Blush</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Cloud Blush Duo</h3><p class="product-price">$28.00</p><button class="btn-add-cart" data-cart="11">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/7755207/pexels-photo-7755207.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Contour"></div><div class="product-info"><p class="product-tag">Contour</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p><h3 class="product-name">Sculpt &amp; Define Stick</h3><p class="product-price">$30.00</p><button class="btn-add-cart" data-cart="12">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/3997989/pexels-photo-3997989.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Highlighter"></div><div class="product-info"><p class="product-tag">Highlighter</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Prism Glow Highlighter</h3><p class="product-price">$32.00</p><button class="btn-add-cart" data-cart="13">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ SKIN ══ -->
+<div id="page-skin" class="page">
+  <div class="skin-split">
+    <div class="skin-left">
+      <p class="section-label">Skincare</p>
+      <h1 class="section-title" style="font-size:clamp(36px,4vw,58px)">Skin That <em>Glows</em><br>From Within</h1>
+      <p class="section-sub">Clean, science-backed formulas that treat while they beautify. No fillers, no compromise.</p>
+      <button class="btn-primary" data-page="offers">Explore Skincare</button>
+      <div class="routine-steps">
+        <div class="routine-step"><div class="step-num">01</div><div class="step-text"><h4>Cleanse</h4><p>Gentle micellar water removes everything without stripping your barrier.</p></div></div>
+        <div class="routine-step"><div class="step-num">02</div><div class="step-text"><h4>Tone &amp; Prep</h4><p>Hydrating toner preps skin to absorb serums up to 40% better.</p></div></div>
+        <div class="routine-step"><div class="step-num">03</div><div class="step-text"><h4>Treat</h4><p>Vitamin C serum targets uneven tone, fine lines and dullness.</p></div></div>
+        <div class="routine-step"><div class="step-num">04</div><div class="step-text"><h4>Moisturize</h4><p>Barrier cream locks in hydration and keeps your glow all day.</p></div></div>
+      </div>
+    </div>
+    <div class="skin-right"><img src="https://images.pexels.com/photos/3762875/pexels-photo-3762875.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Skincare"></div>
+  </div>
+  <div class="section">
+    <p class="section-label">Skincare Collection</p>
+    <h2 class="section-title">Your <em>Daily Ritual</em></h2>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Serum"></div><div class="product-info"><p class="product-tag">Serum</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Glow Serum Vitamin C</h3><p class="product-price">$52.00</p><button class="btn-add-cart" data-cart="4">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/3762875/pexels-photo-3762875.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Moisturizer"></div><div class="product-info"><p class="product-tag">Moisturizer</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Barrier Repair Cream</h3><p class="product-price">$44.00</p><button class="btn-add-cart" data-cart="14">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Toner"></div><div class="product-info"><p class="product-tag">Toner</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p><h3 class="product-name">Hydra-Balance Toner</h3><p class="product-price">$28.00</p><button class="btn-add-cart" data-cart="15">+ Add to Cart</button></div></div>
+      <div class="product-card"><div class="product-img"><img src="https://images.pexels.com/photos/5240714/pexels-photo-5240714.jpeg?auto=compress&cs=tinysrgb&w=600" alt="SPF"></div><div class="product-info"><p class="product-tag">SPF</p><p class="product-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p><h3 class="product-name">Invisible Shield SPF 50</h3><p class="product-price">$36.00</p><button class="btn-add-cart" data-cart="16">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ OFFERS ══ -->
+<div id="page-offers" class="page">
+  <div class="page-hero-strip">
+    <p class="section-label" style="color:var(--tan)">Limited Time</p>
+    <h1 class="section-title" style="color:white;font-size:clamp(40px,5vw,68px)">Spring <em>Offers</em></h1>
+    <p style="color:rgba(242,232,219,0.6);font-size:14px;max-width:480px;margin-top:12px;line-height:1.7;">Up to 40% off on selected products. Free shipping on orders over $60.</p>
+  </div>
+  <div class="section">
+    <p class="section-label">Hot Deals</p>
+    <h2 class="section-title">Don't Miss <em>These</em></h2>
+    <div class="offer-grid">
+      <div class="offer-card"><img src="https://images.pexels.com/photos/3997989/pexels-photo-3997989.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Offer 1"><div class="offer-badge">-30%</div><div class="offer-content"><p class="offer-tag">Foundation</p><h3 class="offer-name">Radiant Skin Tint SPF 30</h3><p class="offer-price"><span class="price-old">$38</span>$26.60</p><button class="btn-add-cart btn-add-cart-offer" data-cart="20">+ Add to Cart</button></div></div>
+      <div class="offer-card"><img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Offer 2"><div class="offer-badge">-25%</div><div class="offer-content"><p class="offer-tag">Lips</p><h3 class="offer-name">Velvet Matte Lip Set</h3><p class="offer-price"><span class="price-old">$48</span>$36.00</p><button class="btn-add-cart btn-add-cart-offer" data-cart="21">+ Add to Cart</button></div></div>
+      <div class="offer-card"><img src="https://images.pexels.com/photos/4238511/pexels-photo-4238511.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Offer 3"><div class="offer-badge">-40%</div><div class="offer-content"><p class="offer-tag">Skincare Bundle</p><h3 class="offer-name">Glow Starter Kit</h3><p class="offer-price"><span class="price-old">$120</span>$72.00</p><button class="btn-add-cart btn-add-cart-offer" data-cart="22">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+  <div class="section section-alt" style="text-align:center">
+    <p class="section-label">Free Shipping</p>
+    <h2 class="section-title" style="margin:0 auto 16px">Orders Over <em>$60</em></h2>
+    <p class="section-sub" style="margin:0 auto 36px;text-align:center">Use code <strong>GLOW2026</strong> at checkout for an extra 10% off your first order.</p>
+    <button class="btn-primary" id="btn-open-cart-offers">View My Cart</button>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ GIFTING ══ -->
+<div id="page-gifting" class="page">
+  <div class="gifting-split">
+    <div class="gifting-img"><img src="https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Gifting"></div>
+    <div class="gifting-text">
+      <p class="section-label" style="color:var(--tan)">Gifting</p>
+      <h1 class="section-title" style="color:white;font-size:clamp(36px,4vw,56px)">The Gift of <em>Glow</em></h1>
+      <p style="color:rgba(242,232,219,0.65);font-size:14px;line-height:1.75;max-width:340px;margin-top:12px;margin-bottom:36px;font-weight:300;">Beautifully curated kits for every budget, wrapped and ready to delight. Free personalised message on every order.</p>
+      <button class="btn-primary" id="btn-open-cart-gifting">Shop Gift Sets</button>
+    </div>
+  </div>
+  <div class="section">
+    <p class="section-label">Gift Sets</p>
+    <h2 class="section-title">Curated with <em>Love</em></h2>
+    <div class="offer-grid">
+      <div class="offer-card"><img src="https://images.pexels.com/photos/3992656/pexels-photo-3992656.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gift 1"><div class="offer-content"><p class="offer-tag">Bestseller Kit</p><h3 class="offer-name">The Glow Starter</h3><p class="offer-price">$65.00</p><button class="btn-add-cart btn-add-cart-offer" data-cart="17">+ Add to Cart</button></div></div>
+      <div class="offer-card"><img src="https://images.pexels.com/photos/5632399/pexels-photo-5632399.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gift 2"><div class="offer-content"><p class="offer-tag">Luxury Set</p><h3 class="offer-name">The Full Ritual</h3><p class="offer-price">$145.00</p><button class="btn-add-cart btn-add-cart-offer" data-cart="18">+ Add to Cart</button></div></div>
+      <div class="offer-card"><img src="https://images.pexels.com/photos/4238511/pexels-photo-4238511.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gift 3"><div class="offer-content"><p class="offer-tag">Mini Set</p><h3 class="offer-name">Try Everything Kit</h3><p class="offer-price">$38.00</p><button class="btn-add-cart btn-add-cart-offer" data-cart="19">+ Add to Cart</button></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ TUTORIAL ══ -->
+<div id="page-tutorial" class="page">
+  <div class="page-hero-strip">
+    <p class="section-label" style="color:var(--tan)">Tutorials</p>
+    <h1 class="section-title" style="color:white;font-size:clamp(38px,5vw,64px)">Learn, Create,<br><em>Radiate</em></h1>
+    <p style="color:rgba(242,232,219,0.6);font-size:14px;max-width:460px;margin-top:12px;line-height:1.7;">Cliquez sur un tutoriel pour le regarder sur YouTube.</p>
+  </div>
+  <div class="section">
+    <p class="section-label">Tous les Tutoriels</p>
+    <h2 class="section-title">Choisissez votre <em>Prochain Look</em></h2>
+    <div class="video-grid">
+      <a class="video-card" href="https://www.youtube.com/watch?v=1WH_1MkqU58" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Smokey Eye"><div class="video-play-btn">&#9654;</div><div class="video-badge">Eyes</div></div>
+        <div class="video-info"><h3 class="video-title">Smokey Eye Facile pour Débutantes</h3><p class="video-meta">Eyes · Maquillage</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=dV5m4LTa4Oo" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/3373736/pexels-photo-3373736.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Cat Eye"><div class="video-play-btn">&#9654;</div><div class="video-badge">Eyes</div></div>
+        <div class="video-info"><h3 class="video-title">Cat Eye Parfait — Technique Pro</h3><p class="video-meta">Eyes · Eyeliner</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=wT3mRqfmNb0" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/4474052/pexels-photo-4474052.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Brow"><div class="video-play-btn">&#9654;</div><div class="video-badge">Eyes</div></div>
+        <div class="video-info"><h3 class="video-title">Sourcils Naturels Bien Dessinés</h3><p class="video-meta">Eyes · Sourcils</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=jN0lOGFEKS8" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/1616403/pexels-photo-1616403.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Lip Tutorial"><div class="video-play-btn">&#9654;</div><div class="video-badge">Lips</div></div>
+        <div class="video-info"><h3 class="video-title">Lèvres Parfaites : Rouge + Contour</h3><p class="video-meta">Lips · Lèvres</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=y4R_LnqVb8I" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/2113855/pexels-photo-2113855.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Glossy Lips"><div class="video-play-btn">&#9654;</div><div class="video-badge">Lips</div></div>
+        <div class="video-info"><h3 class="video-title">Gloss et Lèvres Glossy 2025</h3><p class="video-meta">Lips · Gloss</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=qeZZ7R9bbzs" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/6624862/pexels-photo-6624862.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Foundation"><div class="video-play-btn">&#9654;</div><div class="video-badge">Face</div></div>
+        <div class="video-info"><h3 class="video-title">Base de Teint Impeccable en 5 min</h3><p class="video-meta">Face · Foundation</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=k_vhQm1MBVQ" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/7755207/pexels-photo-7755207.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Contouring"><div class="video-play-btn">&#9654;</div><div class="video-badge">Face</div></div>
+        <div class="video-info"><h3 class="video-title">Contouring Naturel pour Tout Visage</h3><p class="video-meta">Face · Contour</p></div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=LjkgdtN-jM8" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb"><img src="https://images.pexels.com/photos/3762875/pexels-photo-3762875.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Skincare"><div class="video-play-btn">&#9654;</div><div class="video-badge">Skin</div></div>
+        <div class="video-info"><h3 class="video-title">Routine Matin Skincare Complète</h3><p class="video-meta">Skin · Routine</p></div>
+      </a>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ BLOG ══ -->
+<div id="page-blog" class="page">
+  <div class="page-hero-strip blog-hero-strip">
+    <p class="section-label">The Glowmuse Journal</p>
+    <h1 class="section-title" style="font-size:clamp(38px,5vw,64px)">Beauty Stories &amp; <em>Inspiration</em></h1>
+    <p class="section-sub" style="margin-top:12px">Trends, tutorials, ingredient deep-dives and real stories from our community.</p>
+  </div>
+  <div class="section">
+    <div class="blog-grid">
+      <div class="blog-card blog-featured"><div class="blog-img tall"><img src="https://images.pexels.com/photos/3373714/pexels-photo-3373714.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Blog 1"></div><div class="blog-body"><p class="blog-cat">Skincare</p><h2 class="blog-title lg">Why Vitamin C Is the One Serum Dermatologists Actually Agree On</h2><p class="blog-meta">March 5, 2026 · 8 min read</p></div></div>
+      <div class="blog-card"><div class="blog-img wide"><img src="https://images.pexels.com/photos/2897531/pexels-photo-2897531.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blog 2"></div><div class="blog-body"><p class="blog-cat">Makeup Tips</p><h3 class="blog-title sm">5 Eye Looks You Can Do in Under 5 Minutes</h3><p class="blog-meta">Feb 28, 2026 · 4 min read</p></div></div>
+      <div class="blog-card"><div class="blog-img wide"><img src="https://images.pexels.com/photos/4465124/pexels-photo-4465124.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blog 3"></div><div class="blog-body"><p class="blog-cat">Wellness</p><h3 class="blog-title sm">How Your Sleep Routine Is Secretly Your Best Skincare</h3><p class="blog-meta">Feb 20, 2026 · 5 min read</p></div></div>
+    </div>
+  </div>
+  <div class="section section-alt">
+    <p class="section-label">Recent Posts</p>
+    <h2 class="section-title">More from the <em>Journal</em></h2>
+    <div class="tips-grid">
+      <div class="tip-card"><div class="tip-thumb"><img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blog 4"></div><div class="tip-body"><p class="tip-cat">Trends · Feb 15</p><h3 class="tip-title">The Return of Glossy Lips: How to Wear It in 2026</h3><p class="tip-desc">Shine is back and better than ever.</p></div></div>
+      <div class="tip-card"><div class="tip-thumb"><img src="https://images.pexels.com/photos/4474052/pexels-photo-4474052.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blog 5"></div><div class="tip-body"><p class="tip-cat">Ingredients · Feb 10</p><h3 class="tip-title">Retinol vs Bakuchiol: Which One Is Right for You?</h3><p class="tip-desc">We break down the science so you don't have to.</p></div></div>
+      <div class="tip-card"><div class="tip-thumb"><img src="https://images.pexels.com/photos/3373737/pexels-photo-3373737.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Blog 6"></div><div class="tip-body"><p class="tip-cat">Community · Feb 5</p><h3 class="tip-title">Real Women, Real Results: Our Community's Fave Products</h3><p class="tip-desc">Unfiltered reviews from the women who swear by these formulas.</p></div></div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══ CONTACT ══ -->
+<div id="page-contact" class="page">
+  <div class="page-hero-strip contact-hero-strip">
+    <p class="section-label">Get in Touch</p>
+    <h1 class="section-title" style="font-size:clamp(36px,5vw,60px)">We'd Love to <em>Hear You</em></h1>
+    <p class="section-sub" style="margin-top:12px">Questions, feedback, press, collabs — our team is here for all of it.</p>
+  </div>
+  <div class="section">
+    <div class="contact-grid">
+      <div>
+        <p class="section-label">Send a Message</p>
+        <h2 class="section-title" style="font-size:32px;margin-bottom:32px">Drop Us a <em>Line</em></h2>
+        <div class="form-field"><label class="form-label">Full Name</label><input type="text" class="form-input" placeholder="Your name" id="c-name"></div>
+        <div class="form-field"><label class="form-label">Email Address</label><input type="email" class="form-input" placeholder="hello@email.com" id="c-email"></div>
+        <div class="form-field"><label class="form-label">Subject</label><input type="text" class="form-input" placeholder="What's on your mind?" id="c-subject"></div>
+        <div class="form-field"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Tell us everything..." id="c-message"></textarea></div>
+        <button class="btn-primary" id="btn-contact-send" style="font-size:13px;padding:14px 36px;">Send Message</button>
+      </div>
+      <div>
+        <div class="contact-img"><img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Contact"></div>
+        <div style="display:flex;flex-direction:column;gap:24px;">
+          <div><p class="contact-label">Customer Care</p><p style="font-size:14px;color:var(--dark)">hello@glowmuse.com</p><p style="font-size:13px;color:var(--mid);font-weight:300;margin-top:4px">Mon–Fri, 9am–6pm GMT</p></div>
+          <div><p class="contact-label">Press &amp; Collabs</p><p style="font-size:14px;color:var(--dark)">press@glowmuse.com</p></div>
+          <div><p class="contact-label">Follow Us</p><div class="social-row"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><p style="color:rgba(242,232,219,0.35)">© 2026 Glowmuse.</p><button class="btn-primary" data-page="home" style="font-size:11px;padding:8px 20px;">&#8592; Home</button></div>
+</div>
+
+<!-- ══════════════ JAVASCRIPT ══════════════ -->
+<script src="script.js"></script>
+</body>
+</html>
