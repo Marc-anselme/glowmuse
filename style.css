@@ -1,3 +1,4 @@
+
 :root {
   --cream: #f2e8db; --warm: #e0cbb4; --tan: #c8a882;
   --dark: #1c1510;  --mid: #4a3828;  --black: #0e0b08;
@@ -349,13 +350,15 @@ footer{background:var(--black);color:var(--cream);padding:64px 60px 32px}
   .page-footer{padding:20px 36px}
 }
 @media(max-width:768px){
-  nav{padding:0 20px;height:56px}
+  nav{padding:0 20px;height:56px;justify-content:space-between}
+  .logo{margin-right:0;font-size:17px}
   .nav-links{display:none}
+  .nav-right{gap:10px;margin-left:auto}
   .nav-right .nav-icon{display:none}
+  .nav-right #btn-search{display:block!important}
   .cart-wrap{display:flex!important}
   .cart-wrap .nav-icon{display:block!important}
   .hamburger{display:flex}
-  .nav-right{gap:8px}
   .hero-fullscreen{height:80vh;min-height:420px}
   .hero-title-big{font-size:clamp(36px,9vw,52px)}
   .hero-sub-center{font-size:13px}
@@ -397,7 +400,8 @@ footer{background:var(--black);color:var(--cream);padding:64px 60px 32px}
 @media(max-width:480px){
   .product-grid{grid-template-columns:1fr 1fr;gap:10px}
   .hero-title-big{font-size:clamp(30px,9vw,40px)}
-  nav{padding:0 16px}
+  nav{padding:0 14px}
+  .logo{font-size:16px}
   .section{padding:40px 16px}
   .page-hero-strip{padding:40px 16px 32px}
   footer{padding:40px 16px 24px}
